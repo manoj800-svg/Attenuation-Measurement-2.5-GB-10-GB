@@ -64,21 +64,13 @@ Using the power budget equation and the parameters below, determine the attenuat
 ---
 
 ## Analysis and Report
-Compare simulation results with pre-lab calculations and record observations.  
+<img width="1505" height="1347" alt="image" src="https://github.com/user-attachments/assets/472c2bb3-6ea6-4322-b400-41053ca9c206" />
 
-Your report should contain:
-- **Cover Page**
-  - Title of the lab  
-  - Course name and number  
-  - Your name  
+## Eye Diagram
+### 2.5Gb layout
+<img width="1228" height="740" alt="Screenshot 2026-07-29 090108" src="https://github.com/user-attachments/assets/d73d8097-9169-4103-91c5-d3353db98231" />
+### 10 Gb layout
+<img width="970" height="732" alt="Screenshot 2026-07-29 090621" src="https://github.com/user-attachments/assets/f8299223-f5f3-41c1-bf08-d4425e053fa4" />
 
-- **Pre-lab Calculations**  
-
-- **Screenshots** of layout and results (including eye diagrams)  
-
-- **Summary Table** for each simulation:
-  | Fiber Length (km) | Received Power (dBm) | Q Factor | BER |
-  |-------------------|-----------------------|----------|-----|
-  
-
-- **Written Summary** of observations and explanations of differences.  
+## Result
+Thus Calculation of attenuation-limited fiber length based on the power budget equation and Simulation of resulting system is verified.
